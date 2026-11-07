@@ -1,0 +1,8 @@
+[
+  {"slug": "airshot", "name": "airshot", "platform": "Mac", "kind": "appcast", "path": "airshot/appcast.xml"},
+  {"slug": "flume", "name": "Flume", "platform": "Mac", "kind": "appcast", "path": "flume/appcast.xml"},
+  {"slug": "airbridge", "name": "AirBridge", "platform": "Mac", "kind": "appcast", "path": "airbridge/latest/appcast.xml"},
+  {"slug": "airbridge", "name": "AirBridge", "platform": "Android", "kind": "ota", "path": "airbridge/latest.json"},
+  {"slug": "klipboard", "name": "Klipboard", "platform": "Mac", "kind": "appcast", "path": "klipboard/latest/appcast.xml"},
+  {"slug": "postvault", "name": "PostVault", "platform": "Android", "kind": "ota", "path": "postvault/latest.json"}
+]
