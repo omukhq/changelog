@@ -1,6 +1,14 @@
 [
   {
     "platform": "Mac",
+    "version": "0.7.25",
+    "date": "2026-12-03",
+    "notes": [
+      "Sends to a phone finish"
+    ]
+  },
+  {
+    "platform": "Mac",
     "version": "0.7.24",
     "date": "2026-10-30",
     "notes": [
